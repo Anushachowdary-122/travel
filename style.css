@@ -1,0 +1,394 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 25px 80px;
+    position: absolute;
+    width: 100%;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: white;
+}
+
+.logo span {
+    color: #f4a261;
+}
+
+
+nav {
+    display: flex;
+    align-items: center;
+}
+
+nav a {
+    color: #fff;
+    margin-left: 25px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #f4a261;
+    text-decoration: underline;
+    transition: 0.3s ease;
+}
+
+.follow-text {
+    color: #fff;
+    font-size: 14px;
+    margin-left: 120px;
+    margin-right: 5px;
+}
+
+.follow-text:hover {
+    color: #f4a261;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.social img {
+    width: 16px;
+    height: 16px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.social img:hover {
+    filter: invert(57%) sepia(80%) saturate(400%) hue-rotate(350deg);
+}
+
+.hero {
+    height: 100vh;
+    background:
+        linear-gradient(to bottom, rgba(0,0,0,0.6), #000),
+        url("../assests/Picture11.png")
+        center / cover no-repeat;
+    display: flex;
+    align-items: center;
+    padding-left: 80px;
+}
+
+.hero-content .tag {
+    color: #f4a261;
+    letter-spacing: 2px;
+    font-size: 14px;
+}
+
+.hero-content h1 {
+    font-size: 60px;
+    margin: 15px 0;
+}
+
+.hero-content p {
+    max-width: 420px;
+    color: #ccc;
+    margin-bottom: 25px;
+}
+
+button {
+    background-color: #f4a261;
+    color: #000;
+    border: none;
+    padding: 12px 28px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #e59440; 
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+}
+
+.icons {
+    display: flex;
+    justify-content: space-around;
+    padding: 50px 80px;
+    /* border-top removed */
+    background-color: #000;
+}
+
+.icon-box {
+    text-align: center;
+}
+
+.icon-box img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.icon-box p {
+    font-size: 14px;
+    color: #ccc;
+}
+
+.holiday-section {
+    padding: 100px 120px;
+}
+
+.holiday-container {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+}
+
+.holiday-image img {
+    width: 360px;
+    height: 480px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.holiday-content {
+    max-width: 420px;
+}
+
+.small-title {
+    color: #f4a261;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.holiday-content h2 {
+    font-size: 38px;
+    margin: 15px 0 20px;
+    line-height: 1.2;
+}
+
+.holiday-content p {
+    color: #bdbdbd;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.holiday-content button {
+    background-color: #f4a261;
+    border: none;
+    padding: 10px 22px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.popular-tours {
+    padding: 80px 120px;
+    text-align: center;
+}
+
+.popular-tours h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.tour-cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.tour-card {
+    position: relative;
+    width: 30%;
+    overflow: hidden;
+
+}
+
+.tour-card img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    display: block;
+}
+
+.tour-text {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    text-align: left;
+}
+
+.tour-text span {
+    font-size: 12px;
+    color: #ddd;
+}
+
+.tour-text p {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.see-btn {
+    margin-top: 40px;
+    background-color: #f4a261;
+    border: none;
+    padding: 10px 28px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.culture-section {
+    padding: 100px 120px;
+}
+
+.culture-container {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.culture-content {
+    max-width: 420px;
+}
+
+.culture-content h2 {
+    font-size: 38px;
+    margin: 15px 0 20px;
+    line-height: 1.2;
+}
+
+.culture-content p {
+    color: #bdbdbd;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.culture-content button {
+    background-color: #f4a261;
+    border: none;
+    padding: 10px 22px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.culture-image img {
+    width: 400px;
+    height: 500px;
+    object-fit: cover;
+    
+    margin-left: 200px;
+}
+
+.cta-footer {
+    padding: 80px 120px;
+    /* border-top removed */
+}
+
+.cta-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+.cta-text h2 {
+    font-size: 32px;
+}
+
+.cta-text p {
+    color: #aaa;
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.cta-input {
+    display: flex;
+    align-items: center;
+    gap: 20px;              
+}
+
+.cta-input input {
+    width: 300px;
+    padding: 12px 15px;
+    background-color: #111;
+    border: 1px solid #333;
+    border-radius: 4px;
+    color: #fff;
+    outline: none;
+    font-size: 14px;
+}
+
+.cta-input button {
+    background-color: #f4a261;
+    border: none;
+    padding: 12px 24px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.cta-input button:hover {
+    background-color: #e59440;
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-links h4 {
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.footer-links p {
+    color: #aaa;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.social-icons a {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.social-icons img {
+    width: 24px;
+    height: 24px;
+    transition: transform 0.3s;
+    cursor: pointer;
+}
+
+.social-icons img:hover {
+    transform: scale(1.2);
+}
+.copyright-bar {
+    width: 100%;
+    background-color: #2a2a2a;
+    color: #ccc;
+    text-align: center;
+    font-size: 13px;
+    padding: 12px 0;
+    margin-top: 40px;
+}
